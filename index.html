@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio cá nhân - sinh viên Công nghệ Sinh học, Đại học Khoa học Tự nhiên, ĐHQGHN">
+  <title>Portfolio | Nguyễn Hoàng Huy</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+  <header class="nav-wrap">
+    <nav class="nav">
+      <a class="brand" href="#top" aria-label="Trang chủ">NH<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-label="Mở menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a href="#about">Giới thiệu</a>
+        <a href="#projects">Dự án</a>
+        <a href="#reflection">Tổng kết</a>
+        <a class="nav-cta" href="#contact">Liên hệ</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span></span>Sinh viên Công nghệ Sinh học · ĐH Khoa học Tự nhiên · ĐHQGHN · 2026</p>
+        <h1>Xin chào, mình là<br><em>Nguyễn Hoàng Huy.</em></h1>
+        <p class="hero-lead">Sinh viên ngành Công nghệ Sinh học tại Đại học Khoa học Tự nhiên, Đại học Quốc gia Hà Nội.</p>
+        <div class="hero-actions">
+          <a class="button button-dark" href="#projects">Xem dự án <span>↓</span></a>
+          <a class="button button-link" href="#about">Về bản thân <span>↗</span></a>
+          <button class="button button-print" type="button" onclick="window.print()">Lưu PDF <span>↗</span></button>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="Ảnh đại diện minh họa">
+        <div class="portrait-card">
+          <div class="portrait-grid"></div>
+          <div class="portrait-orbit orbit-one"></div>
+          <div class="portrait-orbit orbit-two"></div>
+          <div class="avatar">
+            <div class="avatar-head"></div>
+            <div class="avatar-neck"></div>
+            <div class="avatar-body"></div>
+          </div>
+          <div class="portrait-tag tag-top"><strong>UI/UX</strong><span>Design</span></div>
+          <div class="portrait-tag tag-bottom"><strong>AI</strong><span>Innovation</span></div>
+        </div>
+      </div>
+      <div class="hero-index">01 <span>/ 04</span></div>
+    </section>
+
+    <section class="marquee" aria-label="Các lĩnh vực">
+      <div class="marquee-track">
+        <span>Web Development</span><b>✦</b><span>UX Research</span><b>✦</b><span>AI Prompting</span><b>✦</b><span>Project Management</span><b>✦</b>
+        <span>Web Development</span><b>✦</b><span>UX Research</span><b>✦</b><span>AI Prompting</span><b>✦</b><span>Project Management</span><b>✦</b>
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="section-heading">
+        <p class="section-number">01 / GIỚI THIỆU</p>
+        <h2>Một hành trình học tập<br><em>được ghi lại bằng dự án.</em></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-main">
+          <p class="lead">Mình tin rằng công nghệ có giá trị nhất khi giải quyết đúng vấn đề, giúp con người làm việc tốt hơn và mang lại trải nghiệm rõ ràng, dễ dùng.</p>
+          <p>Trong học phần này, mình đã thực hành từ việc tổ chức thông tin, tìm kiếm dữ liệu, thiết kế prompt đến hợp tác trực tuyến và đánh giá bài học theo góc nhìn AI có trách nhiệm.</p>
+        </div>
+        <div class="about-facts">
+          <div><strong>07</strong><span>Bài tập đã hoàn thành</span></div>
+          <div><strong>04</strong><span>Khối kỹ năng chính</span></div>
+          <div><strong>1</strong><span>Dự án portfolio tổng kết</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading split">
+        <div>
+          <p class="section-number">02 / DỰ ÁN</p>
+          <h2>Những gì mình<br><em>đã làm.</em></h2>
+        </div>
+        <p>Mỗi bài tập là một bước hoàn thiện tư duy — từ quản trị thông tin đến sáng tạo có trách nhiệm với AI.</p>
+      </div>
+
+      <div class="project-list">
+        <article class="project-card featured" data-category="quản lý">
+          <div class="project-info">
+            <p class="project-meta">Bài 1 · Quản lý thông tin</p>
+            <h3>Tổ chức & quản lý dữ liệu cá nhân</h3>
+            <p>Tái cấu trúc thư mục học tập, chuẩn hóa quy tắc đặt tên, loại bỏ file trùng lặp và xây dựng chiến lược sao lưu dữ liệu bằng ổ cứng ngoài kết hợp Google Drive/OneDrive.</p>
+            <div class="tags"><span>Organization</span><span>Notion</span><span>Workflow</span></div>
+            <button class="project-detail" type="button" data-project="1">Xem quy trình <span>↗</span></button>
+          </div>
+          <div class="project-art art-folder">
+            <div class="folder folder-back"></div>
+            <div class="folder folder-front">
+              <div class="folder-tab">PORTFOLIO</div>
+              <div class="file-row"><i></i><b>01</b><span>Quản lý</span></div>
+              <div class="file-row"><i></i><b>02</b><span>Tìm kiếm</span></div>
+              <div class="file-row"><i></i><b>03</b><span>Prompt</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="tìm kiếm">
+          <div class="project-art art-search">
+            <div class="search-window">
+              <div class="search-bar"><span>⌕</span><b>AI trong giáo dục</b></div>
+              <div class="result-card"><i></i><div><b>Nguồn học thuật</b><span>Đáng tin cậy · Được trích dẫn</span></div></div>
+              <div class="result-card"><i></i><div><b>Báo cáo ứng dụng</b><span>Thực nghiệm · Phân tích dữ liệu</span></div></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <p class="project-meta">Bài 2 · Tìm kiếm & đánh giá</p>
+            <h3>Prompt hiệu quả cho tác vụ học tập</h3>
+            <p>Xây dựng và thử nghiệm 9 prompt ở ba mức độ cho tóm tắt học thuật, giải thích CRISPR-Cas9 và tạo câu hỏi ôn tập hô hấp tế bào.</p>
+            <div class="tags"><span>Research</span><span>Critical Thinking</span><span>Sources</span></div>
+            <button class="project-detail" type="button" data-project="2">Xem phân tích <span>↗</span></button>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="prompt">
+          <div class="project-info">
+            <p class="project-meta">Bài 3 · Tổng hợp tài liệu khoa học</p>
+            <h3>Nghiên cứu kháng bệnh bạc lá bằng OsSWEET</h3>
+            <p>Tìm kiếm, đối chiếu và tổng hợp 6 nghiên cứu CRISPR/Cas9 để đánh giá khả năng kháng bệnh bạc lá ở lúa mà không làm giảm đặc tính nông học.</p>
+            <div class="tags"><span>Prompt</span><span>AI</span><span>Iteration</span></div>
+            <button class="project-detail" type="button" data-project="3">Xem ví dụ <span>↗</span></button>
+          </div>
+          <div class="project-art art-prompt">
+            <div class="prompt-code">
+              <div class="code-head"><span></span><span></span><span></span></div>
+              <p><i>Role:</i> Chuyên gia UX</p>
+              <p><i>Task:</i> Đánh giá giao diện</p>
+              <p><i>Context:</i> Sinh viên đại học</p>
+              <div class="prompt-output">✓ 4 gợi ý cải thiện</div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="hợp tác">
+          <div class="project-art art-team">
+            <div class="team-board">
+              <div class="board-head"><b>NHÓM UX — Sprint 01</b><span>•••</span></div>
+              <div class="kanban">
+                <div><small>ĐANG LÀM</small><b>Khảo sát</b><div class="faces">NK +2</div></div>
+                <div><small>ĐÁNH GIÁ</small><b>Wireframe</b><div class="faces coral">LT +1</div></div>
+                <div><small>HOÀN TẤT</small><b>Prototype</b><div class="faces mint">✓</div></div>
+              </div>
+            </div>
+          </div>
+          <div class="project-info">
+            <p class="project-meta">Bài 4 · Hợp tác trực tuyến</p>
+            <h3>Quản lý công việc nhóm bằng công cụ số</h3>
+            <p>Lập kế hoạch, phân công vai trò, theo dõi tiến độ và phản hồi trong môi trường làm việc trực tuyến để hoàn thành dự án nhóm.</p>
+            <div class="tags"><span>Teamwork</span><span>Trello</span><span>Communication</span></div>
+            <button class="project-detail" type="button" data-project="4">Xem quy trình <span>↗</span></button>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="AI sáng tạo">
+          <div class="project-info">
+            <p class="project-meta">Bài 5 · Sáng tạo với AI</p>
+            <h3>Sản phẩm nội dung hỗ trợ bởi AI</h3>
+            <p>Kết hợp hình ảnh, video hoặc bài viết và quy trình sáng tạo có kiểm soát để tạo ra nội dung chất lượng, có nguồn gốc rõ ràng.</p>
+            <div class="tags"><span>Content</span><span>Generative AI</span><span>Ethics</span></div>
+            <button class="project-detail" type="button" data-project="5">Xem sản phẩm <span>↗</span></button>
+          </div>
+          <div class="project-art art-ai">
+            <div class="ai-canvas">
+              <div class="spark spark-a">✦</div>
+              <div class="spark spark-b">✦</div>
+              <div class="ai-type">IDEA <span>→</span> REAL</div>
+              <div class="ai-stats"><b>AI-assisted</b><span>Human-led</span></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card" data-category="trách nhiệm">
+          <div class="project-art art-reflection">
+            <div class="ethics-stack">
+              <div><span>01</span><b>Minh bạch</b></div>
+              <div><span>02</span><b>Bảo vệ dữ liệu</b></div>
+              <div><span>03</span><b>Trách nhiệm</b></div>
+            </div>
+          </div>
+          <div class="project-info">
+            <p class="project-meta">Bài 6 · AI có trách nhiệm</p>
+            <h3>Tranh luận & đánh giá rủi ro trong học tập</h3>
+            <p>Phân tích các mối liên hệ, bias, quyền riêng tư và nguy cơ của AI; đề xuất giải pháp kiểm chứng và sử dụng có kiểm soát.</p>
+            <div class="tags"><span>AI Ethics</span><span>Policy</span><span>Reflection</span></div>
+            <button class="project-detail" type="button" data-project="6">Xem phản biện <span>↗</span></button>
+          </div>
+        </article>
+        <article class="project-card" data-category="nghiên cứu khoa học">
+          <div class="project-info">
+            <p class="project-meta">Bài 7 · Tổng hợp tài liệu khoa học</p>
+            <h3>Chỉnh sửa OsSWEET bằng CRISPR/Cas9</h3>
+            <p>Tổng quan nhanh sáu nghiên cứu về tạo giống lúa kháng bệnh bạc lá, so sánh sửa promoter và knockout, đặc tính nông học và giới hạn thực nghiệm.</p>
+            <div class="tags"><span>CRISPR/Cas9</span><span>OsSWEET</span><span>Literature Review</span></div>
+            <button class="project-detail" type="button" data-project="7">Xem tổng quan <span>↗</span></button>
+          </div>
+          <div class="project-art art-folder">
+            <div class="folder folder-back"></div>
+            <div class="folder folder-front">
+              <div class="folder-tab">NGHIÊN CỨU</div>
+              <div class="file-row"><i></i><b>06</b><span>Nghiên cứu gốc</span></div>
+              <div class="file-row"><i></i><b>2</b><span>Hướng chỉnh sửa</span></div>
+              <div class="file-row"><i></i><b>7A</b><span>Báo cáo tổng hợp</span></div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reflection" id="reflection">
+      <div class="reflection-copy">
+        <p class="section-number">03 / TỔNG KẾT</p>
+        <h2>Bài học lớn nhất:<br><em>đừng để công cụ thay thế tư duy.</em></h2>
+      </div>
+      <div class="reflection-body">
+        <p>Học phần này giúp mình hiểu rằng công nghệ mạnh nhất không nằm ở độ phức tạp của công cụ, mà ở cách con người đặt câu hỏi, kiểm chứng và áp dụng kết quả một cách có trách nhiệm.</p>
+        <div class="lesson-list">
+          <div><span>01</span><p><b>Tư duy trước công cụ</b> — xác định mục tiêu rõ ràng trước khi bắt đầu.</p></div>
+          <div><span>02</span><p><b>Luôn kiểm chứng</b> — nguồn, dữ liệu và kết quả cần được đối chiếu.</p></div>
+          <div><span>03</span><p><b>Con người dẫn dắt AI</b> — duy trì sự sáng tạo, phán đoán và trách nhiệm cá nhân.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <p>Portfolio này là dấu mốc, không phải điểm kết thúc.</p>
+      <h2>Hãy cùng tạo ra<br><em>một điều có ý nghĩa.</em></h2>
+      <a class="button button-light" href="mailto:nguyenminhkha@example.com">Gửi email <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#top">NH<span>.</span></a>
+    <p>© 2026 · Nguyễn Hoàng Huy</p>
+    <div><a href="#top">LinkedIn</a><a href="#top">GitHub</a></div>
+  </footer>
+
+  <dialog class="project-modal" id="project-modal">
+    <button class="modal-close" type="button" aria-label="Đóng">×</button>
+    <p class="modal-kicker"></p>
+    <h3></h3>
+    <p class="modal-desc"></p>
+    <div class="modal-outcomes"></div>
+    <div class="modal-links"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
